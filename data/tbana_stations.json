@@ -254,15 +254,6 @@
   {
     "line": 11,
     "direction": 0,
-    "stop_id": "9022050012056002",
-    "name": "Kungsträdgården",
-    "lat": 59.330286,
-    "lon": 18.073633,
-    "shape_dist_traveled": 8749.53
-  },
-  {
-    "line": 11,
-    "direction": 0,
     "stop_id": "9022050012802002",
     "name": "Akalla",
     "lat": 59.414782,
@@ -357,6 +348,15 @@
     "name": "T-Centralen",
     "lat": 59.332429,
     "lon": 18.06199,
+    "shape_dist_traveled": 999999.0
+  },
+  {
+    "line": 11,
+    "direction": 0,
+    "stop_id": "9022050012056002",
+    "name": "Kungsträdgården",
+    "lat": 59.330286,
+    "lon": 18.073633,
     "shape_dist_traveled": 999999.0
   },
   {
