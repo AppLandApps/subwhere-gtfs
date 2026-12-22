@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21T10:08:19.610505+00:00",
+  "updated_at": "2026-12-22T09:53:06.238523+00:00",
   "trips_count": 12635,
   "stop_times_count": 256594,
   "stop_names_count": 222,
   "stations_count": 356,
   "schedule_stations": 100,
   "schedule_departures": 243959,
-  "service_dates": 184
+  "service_dates": 183
 }
